@@ -1,0 +1,34 @@
+{
+  "headers": {
+    "x-nextjs-stale-time": "300",
+    "x-nextjs-prerender": "1",
+    "x-next-cache-tags": "_N_T_/layout,_N_T_/enquiry/layout,_N_T_/enquiry/page,_N_T_/enquiry"
+  },
+  "segmentPaths": [
+    "/_tree",
+    "/_full",
+    "/enquiry/__PAGE__"
+  ],
+  "prefetchHints": {
+    "hints": 64,
+    "slots": {
+      "children": {
+        "hints": 96,
+        "slots": {
+          "children": {
+            "hints": 160,
+            "slots": null
+          }
+        }
+      }
+    }
+  },
+  "routeCache": {
+    "key": "/route-cache/APP_PAGE/4aa1c25ceaec8b44d97a06bed04464e198fe4ca16ed266f02235855e212fdd50/$/enquiry",
+    "owner": {
+      "kind": "APP_PAGE",
+      "sourceRoute": "/enquiry/page"
+    },
+    "isFallback": false
+  }
+}

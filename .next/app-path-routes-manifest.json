@@ -1,0 +1,22 @@
+{
+  "/_global-error/page": "/_global-error",
+  "/_not-found/page": "/_not-found",
+  "/about/page": "/about",
+  "/contact/page": "/contact",
+  "/disclaimer/page": "/disclaimer",
+  "/enquiry/page": "/enquiry",
+  "/faq/page": "/faq",
+  "/hospitals/page": "/hospitals",
+  "/how-it-works/page": "/how-it-works",
+  "/icon.svg/route": "/icon.svg",
+  "/opengraph-image/route": "/opengraph-image",
+  "/page": "/",
+  "/pricing/page": "/pricing",
+  "/privacy/page": "/privacy",
+  "/robots.txt/route": "/robots.txt",
+  "/security/page": "/security",
+  "/services/page": "/services",
+  "/sitemap.xml/route": "/sitemap.xml",
+  "/terms/page": "/terms",
+  "/travel-to-india/page": "/travel-to-india"
+}

@@ -1,0 +1,82 @@
+{
+  "app": {
+    "[project]/apps/public_web/src/app/_not-found/page": [
+      "static/media/5f7025a340c0f0da-s.p.27fa3ydrbgk29.woff2",
+      "static/media/a6fd56cd89ea0e72-s.p.1hij5ex6k3v9q.woff2",
+      "static/media/75cb990346c55dc4-s.p.40bho2kviej2o.woff2"
+    ],
+    "[project]/apps/public_web/src/app/about/page": [
+      "static/media/5f7025a340c0f0da-s.p.27fa3ydrbgk29.woff2",
+      "static/media/a6fd56cd89ea0e72-s.p.1hij5ex6k3v9q.woff2",
+      "static/media/75cb990346c55dc4-s.p.40bho2kviej2o.woff2"
+    ],
+    "[project]/apps/public_web/src/app/contact/page": [
+      "static/media/5f7025a340c0f0da-s.p.27fa3ydrbgk29.woff2",
+      "static/media/a6fd56cd89ea0e72-s.p.1hij5ex6k3v9q.woff2",
+      "static/media/75cb990346c55dc4-s.p.40bho2kviej2o.woff2"
+    ],
+    "[project]/apps/public_web/src/app/disclaimer/page": [
+      "static/media/5f7025a340c0f0da-s.p.27fa3ydrbgk29.woff2",
+      "static/media/a6fd56cd89ea0e72-s.p.1hij5ex6k3v9q.woff2",
+      "static/media/75cb990346c55dc4-s.p.40bho2kviej2o.woff2"
+    ],
+    "[project]/apps/public_web/src/app/enquiry/page": [
+      "static/media/5f7025a340c0f0da-s.p.27fa3ydrbgk29.woff2",
+      "static/media/a6fd56cd89ea0e72-s.p.1hij5ex6k3v9q.woff2",
+      "static/media/75cb990346c55dc4-s.p.40bho2kviej2o.woff2"
+    ],
+    "[project]/apps/public_web/src/app/faq/page": [
+      "static/media/5f7025a340c0f0da-s.p.27fa3ydrbgk29.woff2",
+      "static/media/a6fd56cd89ea0e72-s.p.1hij5ex6k3v9q.woff2",
+      "static/media/75cb990346c55dc4-s.p.40bho2kviej2o.woff2"
+    ],
+    "[project]/apps/public_web/src/app/hospitals/page": [
+      "static/media/5f7025a340c0f0da-s.p.27fa3ydrbgk29.woff2",
+      "static/media/a6fd56cd89ea0e72-s.p.1hij5ex6k3v9q.woff2",
+      "static/media/75cb990346c55dc4-s.p.40bho2kviej2o.woff2"
+    ],
+    "[project]/apps/public_web/src/app/how-it-works/page": [
+      "static/media/5f7025a340c0f0da-s.p.27fa3ydrbgk29.woff2",
+      "static/media/a6fd56cd89ea0e72-s.p.1hij5ex6k3v9q.woff2",
+      "static/media/75cb990346c55dc4-s.p.40bho2kviej2o.woff2"
+    ],
+    "[project]/apps/public_web/src/app/page": [
+      "static/media/5f7025a340c0f0da-s.p.27fa3ydrbgk29.woff2",
+      "static/media/a6fd56cd89ea0e72-s.p.1hij5ex6k3v9q.woff2",
+      "static/media/75cb990346c55dc4-s.p.40bho2kviej2o.woff2"
+    ],
+    "[project]/apps/public_web/src/app/pricing/page": [
+      "static/media/5f7025a340c0f0da-s.p.27fa3ydrbgk29.woff2",
+      "static/media/a6fd56cd89ea0e72-s.p.1hij5ex6k3v9q.woff2",
+      "static/media/75cb990346c55dc4-s.p.40bho2kviej2o.woff2"
+    ],
+    "[project]/apps/public_web/src/app/privacy/page": [
+      "static/media/5f7025a340c0f0da-s.p.27fa3ydrbgk29.woff2",
+      "static/media/a6fd56cd89ea0e72-s.p.1hij5ex6k3v9q.woff2",
+      "static/media/75cb990346c55dc4-s.p.40bho2kviej2o.woff2"
+    ],
+    "[project]/apps/public_web/src/app/security/page": [
+      "static/media/5f7025a340c0f0da-s.p.27fa3ydrbgk29.woff2",
+      "static/media/a6fd56cd89ea0e72-s.p.1hij5ex6k3v9q.woff2",
+      "static/media/75cb990346c55dc4-s.p.40bho2kviej2o.woff2"
+    ],
+    "[project]/apps/public_web/src/app/services/page": [
+      "static/media/5f7025a340c0f0da-s.p.27fa3ydrbgk29.woff2",
+      "static/media/a6fd56cd89ea0e72-s.p.1hij5ex6k3v9q.woff2",
+      "static/media/75cb990346c55dc4-s.p.40bho2kviej2o.woff2"
+    ],
+    "[project]/apps/public_web/src/app/terms/page": [
+      "static/media/5f7025a340c0f0da-s.p.27fa3ydrbgk29.woff2",
+      "static/media/a6fd56cd89ea0e72-s.p.1hij5ex6k3v9q.woff2",
+      "static/media/75cb990346c55dc4-s.p.40bho2kviej2o.woff2"
+    ],
+    "[project]/apps/public_web/src/app/travel-to-india/page": [
+      "static/media/5f7025a340c0f0da-s.p.27fa3ydrbgk29.woff2",
+      "static/media/a6fd56cd89ea0e72-s.p.1hij5ex6k3v9q.woff2",
+      "static/media/75cb990346c55dc4-s.p.40bho2kviej2o.woff2"
+    ]
+  },
+  "appUsingSizeAdjust": true,
+  "pages": {},
+  "pagesUsingSizeAdjust": false
+}
